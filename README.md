@@ -7,7 +7,7 @@
 <!-- Możesz dodać statystyki GitHub lub inne grafiki tutaj -->
 <!--
 ![Dominik's GitHub stats](https://github-readme-stats.vercel.app/api?username=DominikZurawski&show_icons=true&theme=radical)
--->\
+-->
 
 <!--## Embedded & RTOS-->
 
