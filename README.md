@@ -1,57 +1,76 @@
-# Hi, I'm Dominik
+## Embedded & RTOS
 
-Software developer with a background in electronics and optoelectronics.
-I build embedded projects with STM32, ESP32 and FreeRTOS, and develop
-Linux images and applications using Yocto Project.
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00979D?style=for-the-badge)
+![Zephyr](https://img.shields.io/badge/Zephyr_basics-7628D1?style=for-the-badge)
 
-My professional experience includes web applications, vision systems
-and measurement data processing. I'm looking for opportunities
-in embedded software and Embedded Linux.
+## Embedded Linux
 
-## Selected projects
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Yocto Project](https://img.shields.io/badge/Yocto_Project-007A87?style=for-the-badge)
+![BitBake](https://img.shields.io/badge/BitBake-225588?style=for-the-badge)
+![systemd](https://img.shields.io/badge/systemd-333333?style=for-the-badge&logo=systemd&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### [OpenRoom Node](https://github.com/DominikZurawski/openroom-node)
-ESP32-C6 sensor and control device with AUTO/MANUAL modes, hysteresis
-and safe output handling when sensor data is lost.
+## Interfaces & Connectivity
 
-Separate firmware variants explore BLE, MQTT over TLS, Matter over Thread
-and Zigbee. Shared control logic in C, host tests and a Zephyr port.
+![UART](https://img.shields.io/badge/UART-455A64?style=for-the-badge)
+![SPI](https://img.shields.io/badge/SPI-455A64?style=for-the-badge)
+![I2C](https://img.shields.io/badge/I2C-455A64?style=for-the-badge)
+![CAN](https://img.shields.io/badge/CAN-455A64?style=for-the-badge)
+![BLE](https://img.shields.io/badge/BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![TLS](https://img.shields.io/badge/TLS-00695C?style=for-the-badge)
+![Thread](https://img.shields.io/badge/Thread-00897B?style=for-the-badge)
+![Matter](https://img.shields.io/badge/Matter-000000?style=for-the-badge)
+![Zigbee](https://img.shields.io/badge/Zigbee-EB0443?style=for-the-badge&logo=zigbee&logoColor=white)
 
-**C · C++ · ESP-IDF · FreeRTOS · Zephyr**
+## Build, Testing & Tools
 
-### [RPi Sentinel](https://github.com/DominikZurawski/yocto-rpi-health-monitor)
-Raspberry Pi health monitor packaged in a custom Yocto Linux image.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![CTest](https://img.shields.io/badge/CTest-064F8C?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
-Custom BitBake recipes for the application and shared library,
-systemd service and watchdog integration, automated application tests
-and documented recovery tests on hardware.
+## Python, Computer Vision & ML
 
-**C · Yocto Project · BitBake · systemd · CMake · CTest**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### [STM32 Gesture Recognition](https://github.com/DominikZurawski/PyTorch-STM32-Gesture-Recognition)
-Gesture recognition using motion data from an ADXL345 accelerometer.
+## Applications & Backend
 
-Data acquisition over SPI, model training in PyTorch and on-device
-inference on STM32 using X-CUBE-AI.
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**C · Python · STM32 · SPI · PyTorch · X-CUBE-AI**
+## Frontend
 
-### [Electronic Helper](https://github.com/DominikZurawski/Electronic-Helper)
-Desktop application supporting electronic circuit design,
-with a Qt interface, LTspice export, unit and widget tests,
-and build automation.
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-**C++20 · Qt · CMake · GitHub Actions**
+## Electronics
 
-## Technologies used in my projects
-
-- **Embedded:** STM32, ESP32-C6, HAL, ESP-IDF, FreeRTOS
-- **Embedded Linux:** Yocto Project, BitBake, systemd
-- **Development and testing:** Git, CMake, CTest, Docker, GitHub Actions
-- **Applications and data:** Python, Qt, OpenCV, PyTorch
-- **Electronics:** KiCad, LTspice
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![LTspice](https://img.shields.io/badge/LTspice-900028?style=for-the-badge)
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/dominik-zurawski/)
-· [Hugging Face](https://huggingface.co/Domino675)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dominik-zurawski/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Domino675)
